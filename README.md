@@ -22,3 +22,6 @@ End-to-end SQL analysis of simulated e-commerce database covering inventory heal
 ## Tools & Skills
 - **MySQL Workbench** · `INNER JOIN` · `LEFT JOIN` · `GROUP BY` · `CASE` · Aggregates · String & Date Functions
 ```[cite: 70]
+
+## Usage & Rights
+© 2026 Kartik Rautela. All rights reserved. Shared for portfolio review and reference only; please do not copy, redistribute, or reuse without permission.
